@@ -7,16 +7,16 @@ settings:
 catalogs:
   default:
     '@volar/language-core':
-      specifier: ^2.4.23
+      specifier: ~2.4.23
       version: 2.4.23
     '@volar/language-server':
-      specifier: ^2.4.23
+      specifier: ~2.4.23
       version: 2.4.23
     '@volar/typescript':
-      specifier: ^2.4.23
+      specifier: ~2.4.23
       version: 2.4.23
     '@volar/vscode':
-      specifier: ^2.4.23
+      specifier: ~2.4.23
       version: 2.4.23
     typescript:
       specifier: ^5.9.2
